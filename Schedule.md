@@ -24,6 +24,6 @@
 
 ### Tuesday-Friday Hackathon (Spectrum Room)
 _(note: Spectrum will be available for those still around on Saturday)_
-    * Daily 2:00 sync-up meeting
-    * Thursday night dinner
-    * Friday 1:00-2:00 Closing Thoughts
+* Daily 2:00 sync-up meeting
+* Thursday night dinner
+* Friday 1:00-2:00 Closing Thoughts
