@@ -17,7 +17,7 @@
 * **3:30-4:00 Break**
 
 * **4:00-6:00**
-    * Informal tutorials / presentation from different teams
+    * Informal Tutorials / Presentations from Different Teams
     * Roundtable / Open Discussion
 
 * **6:00 Dinner**
