@@ -1,6 +1,8 @@
 ## DVID Ecosystem Workshop and Hackathon (2016)
 *Big Data and Software Portability Solutions in Connectomics*
 
+**(Wiki status: documentation still being added)**
+
 The goals of this workshop/hackathon are to encourage integration of various algorithms (e.g., image
 alignment, synapse detection, segmentation) and tools (e.g, tracing clients and volume visualization) into the
 DVID ecosystem and further develop service API conventions necessary for connectomics research. DVID
