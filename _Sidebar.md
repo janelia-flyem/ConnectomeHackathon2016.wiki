@@ -2,7 +2,7 @@ Table of Contents
 
 * [Overview](Home)
 * [Participants](Attendees)
-* [Workshop Schedule](Schedule)
+* [Schedule April 4-9](Schedule)
 * [DVID Overview](DVID Overview)
 * [DVID Spark Services](DVIDSparkServices)
 * [Accessing Optic Lobe Dataset using Google Cloud](Accessing Optic Lobe Dataset using Google Cloud)
