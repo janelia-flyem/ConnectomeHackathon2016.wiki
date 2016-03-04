@@ -11,6 +11,3 @@ in mind. A strong emphasis will be designing tools that are deployable to the cl
 and cost­-effective use by both small and large labs.
 
 This wiki provides information on hackathon logistics and documentation for working with the DVID ecosystem.  Participants (and general community) will have access to a large ground truth dataset through the DVID API.  This will allow participants to easily experiment with large-scale segmentation and evaluation algorithms and design interactive clients that conform to the DVID API. 
-
-
-information on the DVID ecosystem and tutorials and information on how to access large datasets 
