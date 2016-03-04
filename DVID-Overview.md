@@ -1,4 +1,4 @@
-A general overview and documentation for [DVID](https://github.com/janelia-flyem/dvid) can be found in the github repository.
+A general overview and documentation for DVID can be [found in the github wiki](https://github.com/janelia-flyem/dvid/wiki).
 
 ### DVID API
 
