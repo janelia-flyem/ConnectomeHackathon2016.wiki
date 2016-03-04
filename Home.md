@@ -1,5 +1,5 @@
 ## DVID Ecosystem Workshop and Hackathon (2016)
-Big Data and Software Portability Solutions in Connectomics
+*Big Data and Software Portability Solutions in Connectomics*
 
 The goals of this workshop/hackathon are to encourage integration of various algorithms (e.g., image
 alignment, synapse detection, segmentation) and tools (e.g, tracing clients and volume visualization) into the
