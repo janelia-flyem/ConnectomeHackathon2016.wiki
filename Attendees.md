@@ -1,4 +1,5 @@
 * [Janez Ales](mailto:janez.ales@iwr.uni-heidelberg.de) (Heidelberg)
+* [Stuart Berg](mailto:bergs@janelia.hhmi.org) (Janelia Research Campus)
 * [Manual Berning](mailto:manuel.berning@brain.mpg.de) (MPI)
 * [Bill Katz](mailto:katzw@janelia.hhmi.org) (Janelia Research Campus)
 * [Khaled Khairy](mailto:khairyk@janelia.hhmi.org) (Janelia Research Campus)
