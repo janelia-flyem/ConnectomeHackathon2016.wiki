@@ -1,4 +1,4 @@
-### _The following dataset is not yet public ... please check back in the next few weeks_
+### _Status: ground-truth segmentation and grayscale now publicly available (more to be added)_
 
 ### Data Provided
 
@@ -18,6 +18,6 @@ Instructions for Reading DVID
 3. Determine which port DVID should run on and ensure that the network for that project allows access to that port.
 4. Launch DVID by using Docker and the Google VM by running the following command in the Google Cloud Shell and modifying the parts in bold:
     
-    gcloud compute instances create **instancename** --image container-vm --zone **us-central1-b** --machine-type **n1-standard-4** --network "**default**" --maintenance-policy "MIGRATE" --scopes default="https://www.googleapis.com/auth/cloud-platform" --tags "http-server","https-server" --metadata "startup-script=docker pull flyem/dvid; docker run -p **8000**:8000 flyem/dvid **bucket-name**"
+    gcloud compute instances create **instancename** --image container-vm --zone **us-central1-b** --machine-type **n1-standard-4** --network "**default**" --maintenance-policy "MIGRATE" --scopes default="https://www.googleapis.com/auth/cloud-platform" --tags "http-server","https-server" --metadata "startup-script=docker pull flyem/dvid; docker run -p **8000**:8000 flyem/dvid flyemrepos-dvid"
 
-    This command creates a VM with 4 cores (**n1-standard-4**) called **instancename** and runs DVID on port **8000** on the network **default** pointing to the data stored in the bucket **bucket-name**.
+    This command creates a VM with 4 cores (**n1-standard-4**) called **instancename** and runs DVID on port **8000** on the network **default** pointing to the data stored in the publicly readable bucket flyemrepos-dvid.
