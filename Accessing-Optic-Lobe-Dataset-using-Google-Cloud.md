@@ -9,7 +9,7 @@
 
 ### Accessing the Data
 
-The data is accessible through a Google Storage Bucket that is publicly readable.  The keys/objects stored in the bucket are accessible through the DVID API.  This bucket can be accessed directly or copied to another location using the Google transfer utility.
+The data is accessible through a Google Storage Bucket that is publicly readable (flyemrepos-dvid).  The keys/objects stored in the bucket are accessible through the DVID API.  This bucket can be accessed directly or copied to another location using the Google transfer utility.
 
 Instructions for Reading DVID
 
