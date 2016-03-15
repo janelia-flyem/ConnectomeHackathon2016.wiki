@@ -2,7 +2,7 @@
 
 ### Data Provided
 
-* Raw EM data for fly optic lobe (including 7 medulla columns) (8x8x8 nm voxels)
+* Raw EM data for part of the fly optic lobe (including 7 medulla columns) (8x8x8 nm voxels)
 * Ground truth segmentation for ~27,000 cubic microns
 * Example un-corrected segmentation from our segmentation workflow
 * Synapse annotations
