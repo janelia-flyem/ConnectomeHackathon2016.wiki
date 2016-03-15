@@ -21,3 +21,5 @@ Instructions for Reading DVID
     gcloud compute instances create **instancename** --image container-vm --zone **us-central1-b** --machine-type **n1-standard-4** --network "**default**" --maintenance-policy "MIGRATE" --scopes default="https://www.googleapis.com/auth/cloud-platform" --tags "http-server","https-server" --metadata "startup-script=docker pull flyem/dvid; docker run -p **8000**:8000 flyem/dvid flyemrepos-dvid"
 
     This command creates a VM with 4 cores (**n1-standard-4**) called **instancename** and runs DVID on port **8000** on the network **default** pointing to the data stored in the publicly readable bucket flyemrepos-dvid.
+
+5.  If you are interested in pulling down the data associated with just the seven column roi, follow the DVID API documentation to download subvolumes from the grayscale and segmentation that correspond to the provided ROI.  The webpage console included in the docker build technically allows for interactive viewing.  The google cloud storage is not designed for low-latency interactive viewing, so use with caution.
