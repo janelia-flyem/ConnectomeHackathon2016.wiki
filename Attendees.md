@@ -5,7 +5,6 @@
 * [Bill Katz](mailto:katzw@janelia.hhmi.org) (Janelia Research Campus)
 * [Khaled Khairy](mailto:khairyk@janelia.hhmi.org) (Janelia Research Campus)
 * [Dean Kleissas](mailto:dean.kleissas@jhuapl.edu) (Hopkins APL)
-* [Daniel Haehn](mailto:haehn@seas.harvard.edu) (Harvard)
 * [Carsten Haubold](mailto:carsten.haubold@iwr.uni-heidelberg.de) (Heidelberg)
 * [Philipp Hanslovsky](mailto:hanslovskyp@janelia.hhmi.org) (Janelia Research Campus)
 * [Quinn Jones](mailto:quinnkjones@gmail.com) (WVU)
