@@ -1,3 +1,4 @@
+![DVID's ecosystem schematic](https://www.dropbox.com/s/4xq4jvvs87mvoeq/DVID%20schematic.png?dl=0)
 A general overview and documentation for DVID can be [found in the github wiki](https://github.com/janelia-flyem/dvid/wiki).
 
 ### DVID API
