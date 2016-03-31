@@ -22,6 +22,8 @@
 * **3:30-4:00 Break**
 
 * **4:00-6:00 Applications and Hackathon Topics**
+    * 4:00-4:15 NeuTu (Ting)
+    * 4:15-4:30 CATMAID (Tom Kazimiers)
     * Informal Tutorials / Presentations from Different Teams
       * Volume visualization tools
       * EM proofreading clients
