@@ -17,7 +17,7 @@
     * DVIDSparkServices Tutorial/Code Walkthrough (1:45-2:15) (Stuart Berg)
     * DVID + Google Cloud Tutorial (2:15-2:45) (Steve Plaza)
     * Stitching, Registration, and Big Compute (2:45-3:15) (Khaled Khairy)
-    * Image Renderer Service (3:15-3:30) (Eric Trautman)
+    * Image Renderer Service (3:15-3:30) (Eric Trautman/Tom Dolafi)
 
 * **3:30-4:00 Break**
 
