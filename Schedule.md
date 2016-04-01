@@ -1,6 +1,7 @@
 ### April 4-9 2016
 
 ### Monday
+(Seminar room)
 
 * **9:30-9:40 Opening Remarks -- Goals, Logistics, Science APIs and Volume Data at Scale**
 
