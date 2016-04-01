@@ -5,8 +5,7 @@
 * **9:30-9:40 Opening Remarks -- Goals, Logistics, Science APIs and Volume Data at Scale**
 
 * **9:40-11:30 DVID**
-    * DVID Overview and Architecture (9:40-10:30) (Bill Katz)
-    * DVID Datatypes, API, and Tutorial (10:30-11) (Bill Katz)
+    * DVID (9:40-11) (Bill Katz)
     * Support libraries: libdvid and dvidjs (11-11:30) (Stuart Berg and Jody Clements)
 * **11:30-12:00 Block & Object Storage Service (BOSS)** (Dean Kleissas, MICrONS Project, APL)
 
