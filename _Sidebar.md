@@ -6,3 +6,4 @@ Table of Contents
 * [DVID Overview](DVID Overview)
 * [DVID Spark Services](DVIDSparkServices)
 * [Accessing Optic Lobe Dataset using Google Cloud](Accessing Optic Lobe Dataset using Google Cloud)
+* [Spawning DVIDSparkServices on Google Cloud Platform](Spawning DVIDSparkServices on Google Cloud Platform)
