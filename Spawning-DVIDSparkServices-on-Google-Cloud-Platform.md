@@ -1,4 +1,4 @@
-(check back for more details)
+(rough instructions, check back for more details)
 
 ## Create base image for launching spark cluster
 
