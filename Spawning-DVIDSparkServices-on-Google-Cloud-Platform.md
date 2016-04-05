@@ -1,6 +1,6 @@
 (rough instructions, check back for more details)
 
-## Create base image for launching spark cluster
+### Create base image for launching spark cluster
 
 Use the server_vm_setup script in DVIDServicesServer/sparklaunch/google to install DVID and related libraries (run script under /usr/local).  Modify the config.json file to the number of spark VMs that you want to spawn.  Modify the dvid.toml to point to a google bucket that you have read/write privilege.  Delete the instance but persist the disk. Create an image named dvidservicesimage using this disk.
 
