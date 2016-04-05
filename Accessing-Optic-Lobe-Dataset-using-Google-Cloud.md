@@ -1,9 +1,9 @@
-### _Status: ground-truth segmentation, test segmentation, synapse, and grayscale now publicly available_
 ### Data Provided
 
 * Raw EM data for part of the fly optic lobe (including 7 medulla columns) (8x8x8 nm voxels)
 * Ground truth segmentation for ~27,000 cubic microns
 * Example un-corrected segmentation from our segmentation workflow
+* Smaller region of interest with ground truth for workflow testing
 * Synapse annotations
 
 ### Accessing the Data
