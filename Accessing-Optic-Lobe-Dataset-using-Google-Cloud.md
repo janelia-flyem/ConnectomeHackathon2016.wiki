@@ -1,5 +1,4 @@
-### _Status: ground-truth segmentation and grayscale now publicly available (more to be added)_
-
+### _Status: ground-truth segmentation, test segmentation, synapse, and grayscale now publicly available_
 ### Data Provided
 
 * Raw EM data for part of the fly optic lobe (including 7 medulla columns) (8x8x8 nm voxels)
